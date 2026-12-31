@@ -2,6 +2,7 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { PublicNavbar } from '@/components/marketing/PublicNavbar'
 import { Hero } from '@/components/marketing/Hero'
+import { NewYearBanner } from '@/components/marketing/NewYearBanner'
 import { PackagingShowcase } from '@/components/marketing/PackagingShowcase'
 import { Marquee } from '@/components/marketing/Marquee'
 import { HowItWorks } from '@/components/marketing/HowItWorks'
@@ -24,6 +25,7 @@ export default async function RootPage() {
       <PublicNavbar />
       <main>
         <Hero />
+        <NewYearBanner />
         <PackagingShowcase />
         <Marquee />
         <HowItWorks />
